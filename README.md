@@ -1,8 +1,8 @@
 # Muhammad Suhaib
 
-Software engineer and IT support analyst in Bristol, UK. I build Python and cloud services, support users and systems day to day, and I'm moving towards security operations.
+Software engineer and service desk analyst in Bristol, UK. I build Python and cloud services, support users and systems day to day, and I'm moving towards security operations.
 
-- **Now:** IT Support / Service Desk Agent at Opus Apeiro. Freshdesk and Freshservice queues, SLAs, escalation to internal IT teams.
+- **Now:** Service Desk Analyst at Opus Apeiro. Freshdesk and Freshservice queues, SLAs, escalation to internal IT teams.
 - **2024 to 2026:** IT Support Analyst at BCA UK. 30+ internal IT tickets a day in ServiceNow and Jira Service Management, Active Directory and Microsoft 365 account and access work, hardware and application faults.
 - **2020 to 2023:** Software Engineer at Prismware Technologies. Python, Django REST Framework, Azure, GCP, Terraform, Jenkins, Kubernetes, Azure Data Factory.
 - **Credentials:** MSc Cyber Security (Distinction, University of the West of England), CompTIA Security+, TryHackMe SAL1
